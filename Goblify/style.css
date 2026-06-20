@@ -1,0 +1,158 @@
+body{
+    background: black;
+    color: aliceblue
+}
+
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    height: 12vh;
+    width: 100%;
+}
+
+
+.nav-left{
+    /*So that all the elements inside this div are aligned properly */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 20px; /*equal gap between each element */  
+}
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 24px;
+}
+.logo img{
+    width: 32px;
+    height: 32px;
+}
+.home-btn{
+    /* HOME BACKGROUND */
+    width: 45px;
+    height: 45px;
+    background-color:#333;
+    border-radius: 45px
+}
+.home-btn:hover{
+    background: #998c8c ;
+}
+.home-btn i{
+    color: rgb(255, 255, 255);
+    width: 45px;
+    height: 45px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.search input{
+    height: 40px;
+    width: 200px;
+    border-radius: 40px; 
+}
+.search i{
+    color: rgb(95, 74, 156);  
+}
+
+
+.nav-right{
+    display: flex;
+    gap: 40px; /*equal gap b/w each element */
+
+}
+.signup{
+    height: 30px;
+    width: 100;
+    border-radius: 40px;
+    
+
+    cursor: pointer; /*cursor becomes hand symbol*/
+    transition: 0.3s;
+}
+.signup:hover{
+    transform: scale(1.15); /*increases the size of an element by 5% */
+    color:black;
+}
+.login{
+    height: 30px;
+    width: 100;
+    border-radius: 40px;
+
+    cursor: pointer; /*cursor becomes hand symbol*/
+    transition: 0.3s;
+}
+.login:hover{
+    transform: scale(1.15); /*increases the size of an element by 5% */
+    color:black;
+}
+
+
+
+.hero{
+    position: relative;
+
+    height:88vh;
+
+    background-image: url(hero.jpg);
+    background-repeat: no-repeat; /*By default,backgrounds repeat if your img is small*/
+    background-size: cover;       /*completely cover the container. Sometimes parts of the image get cropped.*/
+    background-position: top;  /*If the image is cropped, CSS must decide which part to keep visible.*/
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.overlay{
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0,0,0,0.4);
+    backdrop-filter: blur(5px);
+}
+.hero-content{
+    position: relative;
+
+    text-align: center;
+    
+}
+.hero-content h1{
+    font-size: 70px;
+    color:white ;
+}
+.hero-content p{
+    font-size: 20px;
+    color: #998c8c;
+
+    margin-bottom: 30px;
+}
+.hero-btn{
+    border-color: #fdfaff;
+    border-radius:  100px;
+    background-color: rgb(130, 130, 160);
+    height: 50px;
+    width: 100px;
+
+    color: white;   /*color of text */
+    
+
+    cursor: pointer; /*cursor becomes hand symbol*/
+    transition: 0.3s;
+}
+.hero-btn:hover{
+    transform: scale(1.05); /*increases the size of an element by 5% */
+    
+    background: #fdfaff; /*color changes when cursor hovers*/
+    color:black;
+}
+
